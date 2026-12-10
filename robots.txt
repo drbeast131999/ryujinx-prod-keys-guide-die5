@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drbeast131999.github.io/ryujinx-prod-keys-guide-die5/sitemap.xml
